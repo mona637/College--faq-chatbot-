@@ -1,0 +1,27 @@
+
+[
+  {
+    "keywords": ["courses", "departments"],
+    "answer": "Our college offers various undergraduate and postgraduate courses. Contact the admission office for details."
+  },
+  {
+    "keywords": ["timing", "college hours"],
+    "answer": "Please contact the college office for the official working hours."
+  },
+  {
+    "keywords": ["library", "books"],
+    "answer": "The college library provides textbooks, reference books and reading facilities."
+  },
+  {
+    "keywords": ["admission", "joining"],
+    "answer": "For admission details, contact the college admission office."
+  },
+  {
+    "keywords": ["fees", "fee structure"],
+    "answer": "Please contact the accounts department for the latest fee structure."
+  },
+  {
+    "keywords": ["contact", "phone number"],
+    "answer": "Please visit the official college website for contact details."
+  }
+]
